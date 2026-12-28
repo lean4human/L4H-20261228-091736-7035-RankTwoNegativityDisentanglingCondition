@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-091736-7035-RankTwoNegativityDisentanglingCondition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "74e9aefc78fd93cdba48bcd0c0f65edeca6e86d1f6d91a555a9b8a3d4bb7fb9c",
+      "source": {
+        "revision": "5885b9b2439c2f83802368c0d647342d413411da",
+        "path": "README.md",
+        "sha256": "d2245af8ad2f22d1c050b2875862064be2823162a9b480df04b9d28a46d00ab0",
+        "authors": [
+          "Yu Guo"
+        ],
+        "locator": "Appendix B.3, page 8, unnumbered Conjecture immediately before Appendix C",
+        "prior_credit": "Guo and Jin discussed ordinary negativity at arbitrary rank. Lyu proved the pure-state squared bound. Guo showed that rank three suffices for failure and proved the rank-two implication for two qubits and any finite third system. The equality example of Zixuan He has rank seven."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\rho_{ABC}$ be a state of rank exactly two on three finite-dimensional quantum systems. If discarding $C$ preserves the ordinary negativity across the cut $A|BC$, must the reduced state on $AC$ have zero negativity? In symbols, is $$N_{A|BC}=N_{AB}\\quad\\Longrightarrow\\quad N_{AC}=0$$ always true?",
+          "title": "Does equality of ordinary negativities force zero remaining negativity for rank-two states?",
+          "value": "This would determine whether rank three is the least possible rank of a mixed state violating the disentangling condition for ordinary negativity across all finite local dimensions."
+        },
+        "zh": {
+          "statement": "设 $\\rho_{ABC}$ 是三个有限维量子系统上秩恰好为二的态。如果舍去 $C$ 后，划分 $A|BC$ 的普通负性保持不变，约化态 $\\rho_{AC}$ 的负性是否必为零？即下列蕴含是否恒成立？$$N_{A|BC}=N_{AB}\\quad\\Longrightarrow\\quad N_{AC}=0$$",
+          "title": "秩二态的普通负性在舍去一方后不变，是否迫使另一对的负性为零？",
+          "value": "这将判定在所有有限局部维数中，违反普通负性解纠缠条件的混态最低秩是否为三。"
+        }
+      }
+    }
+  }
 }
