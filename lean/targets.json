@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "74e9aefc78fd93cdba48bcd0c0f65edeca6e86d1f6d91a555a9b8a3d4bb7fb9c",
-      "source": {
-        "revision": "5885b9b2439c2f83802368c0d647342d413411da",
-        "path": "README.md",
-        "sha256": "d2245af8ad2f22d1c050b2875862064be2823162a9b480df04b9d28a46d00ab0",
-        "authors": [
-          "Yu Guo"
-        ],
-        "locator": "Appendix B.3, page 8, unnumbered Conjecture immediately before Appendix C",
-        "prior_credit": "Guo and Jin discussed ordinary negativity at arbitrary rank. Lyu proved the pure-state squared bound. Guo showed that rank three suffices for failure and proved the rank-two implication for two qubits and any finite third system. The equality example of Zixuan He has rank seven."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\rho_{ABC}$ be a state of rank exactly two on three finite-dimensional quantum systems. If discarding $C$ preserves the ordinary negativity across the cut $A|BC$, must the reduced state on $AC$ have zero negativity? In symbols, is $$N_{A|BC}=N_{AB}\\quad\\Longrightarrow\\quad N_{AC}=0$$ always true?",
@@ -35,7 +23,43 @@
           "title": "秩二态的普通负性在舍去一方后不变，是否迫使另一对的负性为零？",
           "value": "这将判定在所有有限局部维数中，违反普通负性解纠缠条件的混态最低秩是否为三。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A pure state is excluded by rank. If the first dimension is one the partial transpose does nothing and all three negativities vanish. The rank-two example in equations twelve and thirteen has global negativity one third and pair negativities one quarter each, so the equality premise fails.",
+        "correspondence": {
+          "conclusion": "Exact equality of the global and first pair negativities implies zero negativity of the other pair. No separability condition is imposed.",
+          "correspondence": "Identify the product basis with triples in the order of the paper. For the full cut, the untransposed index is itself a pair. After either contraction it is a single local index. All three uses of ordinary negativity apply equation one to a trace-one density matrix. The first two qubits in Proposition 3 give only a special case. The implication includes zero equality.",
+          "definitions": "Each matrix index is a triple of local basis labels. The two reductions contract the same third or second label in the row and column. Partial transposition exchanges only the first labels and leaves all other labels where they were. The trace norm sums the square roots of all eigenvalues of the conjugate transpose times the matrix, with multiplicity.",
+          "hypotheses": "Global positivity, unit trace and rank exactly two are imposed over the complex numbers. All positive finite local dimensions are quantified. No condition on the reduced ranks, sign of the common value or choice of a decomposition is added.",
+          "reviewer": "site-review-ydDa2NXLT2iPjZiIBJLzeHy29upwapZP3JMCV7t6MvE",
+          "scope": "Only the unnumbered conjecture on page eight. The projector criterion, numerics and stronger special-case structure are background.",
+          "source_statement": "The italic conjecture in Appendix B.3 asks about equality after losing the third party. The negativity in equation one uses the partial transpose on the first party. The labels in equation four name the global cut and the two actual marginals."
+        },
+        "dependencies": "Mathlib supplies complex matrices, rank, trace, positive semidefiniteness and the Hermitian spectral theorem. The two contractions, partial transpose, trace norm and ordinary negativity are defined in the file.",
+        "domains": "Finite local computational bases, complex matrices with their ordinary rank, trace, positive semidefinite order and real trace norms.",
+        "evidence": {
+          "audit_sha256": "2b724fc14011c5f80f611f0c381300a7ee40ebfe1874b524d596b5e368b16a7c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c7473e85266886fa5f85a944e4a088f11f04d1ce13d60843abe8a3d211928784"
+        },
+        "nonvacuity": "Take a Bell pair on the first two qubits and the maximally mixed qubit as a third system in product. The global density has rank two. The Bell partial transpose has three eigenvalues one half and one eigenvalue minus one half. Tensoring with the mixed qubit preserves the trace norm, so the equality holds at one half. The other pair is maximally mixed.",
+        "preparer": "site-publication-5885b9b2439c2f83802368c0d647342d413411da",
+        "reviewer": "site-review-ydDa2NXLT2iPjZiIBJLzeHy29upwapZP3JMCV7t6MvE",
+        "source_sha256": "d2245af8ad2f22d1c050b2875862064be2823162a9b480df04b9d28a46d00ab0",
+        "target_digest": "74e9aefc78fd93cdba48bcd0c0f65edeca6e86d1f6d91a555a9b8a3d4bb7fb9c"
+      },
+      "source": {
+        "authors": [
+          "Yu Guo"
+        ],
+        "locator": "Appendix B.3, page 8, unnumbered Conjecture immediately before Appendix C",
+        "path": "README.md",
+        "prior_credit": "Guo and Jin discussed ordinary negativity at arbitrary rank. Lyu proved the pure-state squared bound. Guo showed that rank three suffices for failure and proved the rank-two implication for two qubits and any finite third system. The equality example of Zixuan He has rank seven.",
+        "revision": "5885b9b2439c2f83802368c0d647342d413411da",
+        "sha256": "d2245af8ad2f22d1c050b2875862064be2823162a9b480df04b9d28a46d00ab0"
+      },
+      "state": "ready",
+      "target_digest": "74e9aefc78fd93cdba48bcd0c0f65edeca6e86d1f6d91a555a9b8a3d4bb7fb9c"
     }
   }
 }
