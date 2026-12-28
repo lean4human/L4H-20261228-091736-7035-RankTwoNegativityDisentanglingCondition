@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is allowed. The rank hypothesis excludes total dimension one.",
+      "clause": "space",
+      "conclusion": "The target includes cases beyond two-dimensional first and second factors.",
+      "definitions": "The first factor indexes the transposed party and the product of the other two indexes its complement.",
+      "dependencies": "Finite products of Fin index a matrix basis of the required tensor dimension.",
+      "hypotheses": "Every Hilbert space has positive finite dimension.",
+      "nonvacuity": "The rank-two state tested independently has dimensions three, three and two.",
+      "quantifiers": "All triples of positive natural dimensions are quantified separately.",
+      "scope_and_credit": "Guo states the conjecture for arbitrary finite local dimensions on PDF page eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero operator fails trace one.",
+      "clause": "density",
+      "conclusion": "The same state supplies the full negativity and both reduced states.",
+      "definitions": "Positive semidefiniteness and trace one define density matrices.",
+      "dependencies": "Mathlib matrix positivity supplies Hermiticity and nonnegative quadratic forms.",
+      "hypotheses": "The state need not be pure or separable.",
+      "nonvacuity": "An entangled two-level projector tensored with a half-and-half state is positive and has trace one.",
+      "quantifiers": "Every complex matrix on the chosen space satisfying the stated predicates is considered.",
+      "scope_and_credit": "The opening definitions and the rank-two conjecture use physical states.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pure states have rank one. The examples with equality and positive remaining negativity in Guo and He have ranks three and seven.",
+      "clause": "rank",
+      "conclusion": "The target isolates the mixed rank-two case.",
+      "definitions": "Matrix rank is the complex dimension of the image.",
+      "dependencies": "The rank dependency is Mathlib matrix rank over the complex numbers.",
+      "hypotheses": "The numerical equality of the rank is exactly two.",
+      "nonvacuity": "The tested product state has two eigenvalues of one-half and sixteen zero eigenvalues.",
+      "quantifiers": "The rank constraint applies to the full matrix before either partial trace.",
+      "scope_and_credit": "Guo distinguishes his rank-two squared-inequality example from his higher-rank disproof of disentangling.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When A has dimension one the trace norms are one. Strict losses under tracing C do not satisfy the premise.",
+      "clause": "equal",
+      "conclusion": "The equality is exact and provides the premise.",
+      "definitions": "Ordinary negativity uses half of trace norm minus one after transposing only the A labels.",
+      "dependencies": "The sum of square roots of eigenvalues of the positive matrix formed from the conjugate transpose times the matrix is its trace norm.",
+      "hypotheses": "The AB reduction sums over equal C coordinates with A and B fixed.",
+      "nonvacuity": "The independent rank-two test gives global and AB negativities of one-half.",
+      "quantifiers": "Equality compares the global cut and the AB reduction for the same state.",
+      "scope_and_credit": "Guo equation one defines ordinary negativity and equation four gives the equality-form implication.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero negativity is a positive partial transpose condition in higher dimensions.",
+      "clause": "conclusion",
+      "conclusion": "Zero AC negativity gives the exact asserted conclusion.",
+      "definitions": "The AC reduction sums over the same B coordinate in row and column.",
+      "dependencies": "The convention is unchanged between the global operator and each reduced operator.",
+      "hypotheses": "Both cuts use the same ordinary partial-transpose negativity convention.",
+      "nonvacuity": "The test state has AC negativity zero by direct diagonalization.",
+      "quantifiers": "Whenever the AB equality holds, the AC reduced state has zero ordinary negativity.",
+      "scope_and_credit": "The unnumbered conjecture immediately before Appendix C gives this conclusion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c7473e85266886fa5f85a944e4a088f11f04d1ce13d60843abe8a3d211928784",
+  "repository": "lean4human/L4H-20261228-091736-7035-RankTwoNegativityDisentanglingCondition",
+  "reviewer_operation": "site-review-ydDa2NXLT2iPjZiIBJLzeHy29upwapZP3JMCV7t6MvE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target preserves positive dimensions, density and exact rank, the two indicated partial traces and the equality implication for ordinary negativity.",
+  "source_digest": "d2245af8ad2f22d1c050b2875862064be2823162a9b480df04b9d28a46d00ab0",
+  "target_id": "proposition"
+}
